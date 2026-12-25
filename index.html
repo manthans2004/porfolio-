@@ -87,6 +87,9 @@ h2{font-size:clamp(1.9rem,4.4vw,2.7rem);letter-spacing:-.03em;font-weight:800;li
 .v3{background:linear-gradient(135deg,#3b1d5e,#9333ea 55%,#f472b6)}
 .v4{background:linear-gradient(135deg,#172554,#2563eb 55%,#2dd4bf)}
 .v5{background:linear-gradient(135deg,#431407,#ea580c 55%,#facc15)}
+.v6{background:linear-gradient(135deg,#111827,#334155 55%,#0ea5e9)}
+.p-text-links{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:14px;font-size:.88rem;font-weight:650}
+.p-text-links a{color:var(--accent2)}.p-text-links a:hover{text-decoration:underline}
 .code{background:rgba(8,9,18,.88);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:18px 20px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.8rem;line-height:1.75;color:#c9cdf5;box-shadow:0 20px 44px rgba(0,0,0,.4);position:relative;max-width:100%;overflow-x:auto;white-space:pre}
 .code .k{color:#a78bfa}.code .s{color:#5eead4}.code .c{color:#6e728c}.code .n{color:#fbbf24}
 .code-bar{display:flex;gap:6px;margin-bottom:12px}
@@ -289,6 +292,27 @@ balance <span class="s">₹56,311</span> · summary API
           <p>An AI-powered, offline-first first-aid guide — because an emergency is exactly when the network, and clear thinking, can fail you.</p>
           <div class="p-hard"><b>The hard part:</b> guidance that stays usable under stress and without connectivity, on a phone someone already owns.</div>
           <div class="tags"><span class="tag">Kotlin</span><span class="tag">Android</span><span class="tag">Firebase</span><span class="tag">Gemini</span></div>
+        </div>
+      </article>
+
+      <article class="project reveal">
+        <div class="visual v6"><div class="code"><span class="code-bar"><i></i><i></i><i></i></span><span class="c"># Hill Cipher, reinforced</span>
+<span class="k">plaintext</span> → matrix blocks
+<span class="k">→</span> custom S-Box <span class="s">S(x)=(7x+3) mod 26</span>
+<span class="k">→</span> CBC chaining + IV, patterns hidden
+<span class="s">✓ text · PDF · image encryption</span></div></div>
+        <div class="p-body">
+          <div class="p-top"><span class="p-kind">Cryptography · Security</span>
+            <span class="p-links"><a class="icon-link" href="https://github.com/manthans2004/Project-Citadel" target="_blank" rel="noopener" aria-label="Project Citadel on GitHub">↗</a></span></div>
+          <h3>Project Citadel</h3>
+          <p>A modernised Hill Cipher with a working web interface — text, PDF and image encryption/decryption with step-by-step visualisation and IV-based key management.</p>
+          <div class="p-hard"><b>The hard part:</b> the classical Hill Cipher is linear and falls to known-plaintext attacks. Citadel breaks that linearity with a custom non-linear S-Box, then chains blocks in CBC mode so plaintext patterns don’t leak — extended from text (mod 26) to binary files (mod 256).</div>
+          <div class="p-text-links">
+            <a href="https://github.com/manthans2004/Project-Citadel/tree/final_citadel_deployment" target="_blank" rel="noopener">Deployment branch ↗</a>
+            <a href="https://github.com/manthans2004/Project-Citadel/blob/main/proposed_solution.md" target="_blank" rel="noopener">Proposed solution ↗</a>
+            <a href="https://github.com/manthans2004/Project-Citadel/blob/main/hill_cipher_analysis.md" target="_blank" rel="noopener">Cipher analysis ↗</a>
+          </div>
+          <div class="tags"><span class="tag">Python</span><span class="tag">Flask</span><span class="tag">Cryptography</span><span class="tag">Hill Cipher</span><span class="tag">CBC Mode</span></div>
         </div>
       </article>
     </div>
